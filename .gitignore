@@ -1,0 +1,71 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Environment files
+.env
+.env.local
+.env.*.local
+backend/.env.local
+frontend/.env.local
+
+# Hardhat
+cache/
+artifacts/
+typechain-types/
+
+# Coverage
+coverage/
+coverage.json
+.coverage_artifacts/
+.coverage_cache/
+.coverage_contracts/
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+frontend/.next/
+frontend/out/
+
+# Logs
+*.log
+logs/
+backend/logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.nyc_output/
+
+# Deployment
+deployments/*.json
+!deployments/.gitkeep
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Private keys (NEVER commit these)
+private-keys/
+*.key
+*.pem
+
+# Database
+*.db
+*.sqlite
+
+# Misc
+.cache/
